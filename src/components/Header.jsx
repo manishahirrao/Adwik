@@ -29,6 +29,9 @@ const Header = ({ scrolled }) => {
           <button onClick={() => scrollToSection("services")} className="nav-link">
             Services
           </button>
+          <button onClick={() => scrollToSection("portfolio")} className="nav-link">
+            Portfolio
+          </button>
           <button onClick={() => scrollToSection("why-choose-us")} className="nav-link">
             Why Us
           </button>
@@ -54,6 +57,9 @@ const Header = ({ scrolled }) => {
           </button>
           <button onClick={() => scrollToSection("services")} className="mobile-nav-link">
             Services
+          </button>
+          <button onClick={() => scrollToSection("portfolio")} className="mobile-nav-link">
+            Portfolio
           </button>
           <button onClick={() => scrollToSection("why-choose-us")} className="mobile-nav-link">
             Why Us
